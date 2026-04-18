@@ -19,8 +19,8 @@ set.seed(42)
 
 # ── 0. Paths ──────────────────────────────────────────────────
 # Set DATA_PATH to the location of your data.xlsx file
-DATA_PATH <- "D:/desktop/data.xlsx"          # change if the file is elsewhere
-OUT_DIR   <- "D:/desktop/STAT Applied DS Data"                  # folder where plots will be saved
+DATA_PATH <- "data.xlsx"          # change if the file is elsewhere
+OUT_DIR   <- "STAT Applied DS Data"                  # folder where plots will be saved
 dir.create(OUT_DIR, showWarnings = FALSE, recursive = TRUE)
 
 save_plot <- function(p, filename, w = 7, h = 5) {
